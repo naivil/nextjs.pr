@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/globals.css"],"sourcesContent":[":root {\n  --base-bg: #d1d9e4;\n  --text-main: #1f2f42;\n}\n\n* {\n  box-sizing: border-box;\n  margin: 0;\n  padding: 0;\n}\n\nhtml,\nbody {\n  max-width: 100vw;\n  overflow-x: hidden;\n}\n\nbody {\n  min-height: 100vh;\n  color: var(--text-main);\n  background:\n    radial-gradient(circle at 10% 0%, rgba(255, 223, 172, 0.3), transparent 28%),\n    linear-gradient(145deg, #dfe5ee 0%, #cdd6e2 54%, #d9e1eb 100%);\n  font-family: var(--font-manrope);\n  -webkit-font-smoothing: antialiased;\n  -moz-osx-font-smoothing: grayscale;\n}\n\n::selection {\n  background: #30465f;\n  color: #f4f8fc;\n}\n\na {\n  color: inherit;\n  text-decoration: none;\n}\r\n"],"names":[],"mappings":"AAAA;;;;;AAKA;;;;;;AAMA;;;;;AAMA;;;;;;;;;AAWA;;;;;AAKA"}}]
+}
